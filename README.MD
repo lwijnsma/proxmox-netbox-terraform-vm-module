@@ -21,7 +21,7 @@ module "proxmox" {
   ssh_keys = ["ssh-ed25519 <SSH_KEY>"]
   
   vm_vlan_id = "1"
-  ip_range = "Netbox Ip range description"
+  ip_range_id = 1
 }
 ```
 
@@ -44,5 +44,7 @@ provider "proxmox" {
   }
 }
 ```
-See [e-breuninger/netbox](https://registry.terraform.io/providers/e-breuninger/netbox/latest/docs) For more info about the netbox provider settings
+See [netboxlabs/netbox](https://registry.terraform.io/providers/netboxlabs/netbox/latest/docs) for more info about the netbox provider settings
 See [bpg/proxmox](https://registry.terraform.io/providers/bpg/proxmox/latest/docs) for more info about the proxmox provider settings
+
+A complete, runnable starting point is in [examples/minimal](examples/minimal/main.tf).
